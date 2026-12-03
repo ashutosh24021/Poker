@@ -1,5 +1,7 @@
 # Felt
 
+**Live demo:** [felt-poker-three.vercel.app](https://felt-poker-three.vercel.app)
+
 A shared chip tracker for 2–10 people playing no-limit Texas Hold’em with one physical deck. Host a fixed-blind game or a tournament, share the room link, and let each player bet from their browser. The host confirms the physical deals and the winners at showdown.
 
 ## Run locally
